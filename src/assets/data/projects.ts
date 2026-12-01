@@ -246,7 +246,7 @@ export const projects: Project[] = [
     objectifs:
       'Créer un site simple à utiliser selon la stack spécifiée en simplifiant maintenance et évolution par la documentation et les tests.',
     stackTechnique: [
-      { label: 'Front-end', value: 'React 19, TypeScript 7, Vite 8, TailwindCSS 4' },
+      { label: 'Front-end', value: 'React 19, TypeScript 7, Vite 8' },
       { label: 'Back-end', value: 'ASP.NET 10 (Minimal API), C# 14, Entity Framework Core 10' },
       { label: 'Base de données', value: 'SQLite (développement) et SQL Server (production)' },
       {
